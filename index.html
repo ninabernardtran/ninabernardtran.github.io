@@ -1,129 +1,469 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-
-  <title>Nina Bernard‑Tran — Deaf Design Researcher</title>
-
-  <link rel="stylesheet" href="css/style.css">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>
+   Nina Bernard-Tran | Portfolio
+  </title>
+<meta content="Nina Bernard-Tran's personal portfolio" name="description"/>
+<script>
+   // Apply the saved theme before the page renders to prevent flashing.
+try {
+  const savedTheme = localStorage.getItem('nina-theme');
+  const preferredTheme = matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+  document.documentElement.dataset.theme =
+    savedTheme === 'light' || savedTheme === 'dark' ? savedTheme : preferredTheme;
+} catch (error) {
+  document.documentElement.dataset.theme = 'dark';
+}
+  </script>
+<link href="css/style.css" rel="stylesheet"/>
 </head>
-
 <body>
-<div class="root">
-  <h2 style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)">Nina Bernard-Tran — Deaf design researcher specializing in instructional design, accessibility, and AI</h2>
-
-  <nav class="nav">
-    <div class="nav-logo">
-      <div class="logo-mark">NBT</div>
-      Nina Bernard-Tran
-    </div>
-    <div class="nav-links">
-      <a href="#" class="active" onclick="showSection('about',this);return false;">About</a>
-      <a href="#" onclick="showSection('projects',this);return false;">Projects</a>
-      <a href="#" onclick="showSection('skills',this);return false;">Skills</a>
-      <a href="https://github.com/ninabernardtran" target="_blank">GitHub ↗</a>
-    </div>
-  </nav>
-
-  <div id="sec-about">
-    <div class="hero">
-      <p class="hero-sub" style="font-style: italic;">
- Current PhD student at Dalhousie University · Seeking wearable AI Research, Accessibility, HCI, and AI/ML internships
-</p>
-      <p class="hero-sub">Nina Bernard‑Tran (she/her/they) is a first‑generation immigrant raised in Seattle, WA, and now based in Nova Scotia, Canada. She is a Deaf design researcher and instructional designer with over 6 years of experience spanning UX research, accessibility evaluation, HCI, and inclusive learning design. 
-      </p>
-      <p class="hero-sub">Her work centers Deaf people in human–computer interaction (HCI), integrating equity, access, and community‑centered approaches into research, design, and evaluation processes.
-      </p>
-      <p class="hero-sub">        
-Nina brings an interdisciplinary background in instructional design, UX/UI, and collaborative research across technical and social domains. Her research interests include accessibility‑focused AI and wearables, sign language technologies, disability studies, and the design of inclusive and culturally responsive usability testing methods.
-      </p>
-      <p class="collab-line">Want to collaborate? → <a href="mailto:ninabernardtran@gmail.com">ninabernardtran@gmail.com</a></p>
-    </div>
-
-    <div class="divider"></div>
-
-    <p class="section-label">Education</p>
-    <div class="about-grid">
-      <div class="about-text">
-        <p>Specializing in instructional design, accessibility, artificial intelligence, and the sociotechnical intersections of disability and technology.</p>
-        <p>Passionate advocate for barrier-free design and Deaf community representation in emerging technology research.</p>
-      </div>
-      <div class="edu-card">
-        <div class="edu-item">
-          <p class="edu-degree">M.S. Accessible Human-centered Computing</p>
-          <p class="edu-school">Gallaudet University</p>
-        </div>
-        <div class="edu-item">
-          <p class="edu-degree">B.S. Disability Studies & Informatics</p>
-          <p class="edu-school">University of Washington</p>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <div id="sec-projects" class="hidden">
-    <p class="section-label">Research & projects</p>
-
-    <div class="year-nav">
-      <button class="year-btn active" onclick="filterYear('all',this)">All</button>
-      <button class="year-btn" onclick="filterYear('current',this)">Current</button>
-      <button class="year-btn" onclick="filterYear('2024',this)">2024</button>
-      <button class="year-btn" onclick="filterYear('2023',this)">2023</button>
-      <button class="year-btn" onclick="filterYear('2022',this)">2022</button>
-      <button class="year-btn" onclick="filterYear('2021',this)">2021</button>
-    </div>
-
-    <div class="projects-list" id="proj-list"></div>
-  </div>
-
-  <div id="sec-skills" class="hidden">
-    <p class="section-label">Expertise & focus areas</p>
-    <div class="skills-cloud">
-      <span class="skill-pill featured">Accessibility (WCAG)</span>
-      <span class="skill-pill featured">Instructional Design</span>
-      <span class="skill-pill featured">Deaf/HCI Research</span>
-      <span class="skill-pill featured">AI & Sign Language</span>
-      <span class="skill-pill">Value Sensitive Design</span>
-      <span class="skill-pill">Universal Design</span>
-      <span class="skill-pill">UX / UI Research</span>
-      <span class="skill-pill">Statistical Analysis</span>
-      <span class="skill-pill">R Programming</span>
-      <span class="skill-pill">Figma</span>
-      <span class="skill-pill">Qualitative Methods</span>
-      <span class="skill-pill">Survey Design</span>
-      <span class="skill-pill">Anti-Ableism Advocacy</span>
-      <span class="skill-pill">Automatic Speech Recognition</span>
-      <span class="skill-pill">ELAN Annotation Tool</span>
-      <span class="skill-pill">Data Visualization</span>
-      <span class="skill-pill">Captioning Systems</span>
-      <span class="skill-pill">ADA / CRPD Policy</span>
-    </div>
-
-    <div class="divider"></div>
-    <p class="section-label">What I've actually learned</p>
-    <div class="skills-cloud">
-      <span class="skill-pill featured">Disability</span>
-      <span class="skill-pill featured">Access</span>
-      <span class="skill-pill featured">Empowerment</span>
-      <span class="skill-pill">Autonomy</span>
-      <span class="skill-pill">Barrier-Free</span>
-      <span class="skill-pill">Storytelling</span>
-      <span class="skill-pill">Allyship</span>
-      <span class="skill-pill">Anti-Ableism</span>
-    </div>
-  </div>
-
-  <div class="divider"></div>
-
-  <div class="footer-row">
-    <a class="footer-btn primary" href="https://github.com/ninabernardtran" target="_blank">github.com/ninabernardtran ↗</a>
-    <a class="footer-btn" href="mailto:ninabernardtran@gmail.com">Email me</a>
-    <button class="footer-btn" onclick="sendPrompt('Help me write a GitHub profile README based on my portfolio as a Deaf design researcher specializing in instructional design, accessibility, and AI')">Generate README ↗</button>
-  </div>
+<div class="shell">
+<aside class="sidebar">
+<div class="avatar">
+<img alt="Nina Bernard-Tran" src="assets/headshot.jpg"/>
 </div>
+<h1>
+     Nina Bernard-Tran
+    </h1>
+<span class="badge">
+     Deaf-AI · Research · Accessibility
+    </span>
+<hr class="rule"/>
+<div class="details">
+<div class="detail">
+<div class="icon">
+       ✉
+      </div>
+<div>
+<small>
+        Email
+       </small>
+<span>
+        nina.tran@dal.ca
+       </span>
+</div>
+</div>
+<div class="detail">
+<div class="icon">
+       ⌖
+      </div>
+<div>
+<small>
+        Location
+       </small>
+<span>
+        Nova Scotia, Canada
+       </span>
+</div>
+</div>
+<div class="detail">
+<div class="icon">
+       ⌘
+      </div>
+<div>
+<small>
+        GitHub
+       </small>
+<span>
+<a href="https://github.com/ninabernardtran" rel="noopener" target="_blank">
+         View profile ↗
+        </a>
+</span>
+</div>
+</div>
+</div>
+<div class="sidefoot">
+<span>
+      ✦
+     </span>
+<span>
+      ✧
+     </span>
+<span>
+      ✦
+     </span>
+</div>
+</aside>
+<main class="main">
+<div class="top">
+<nav aria-label="Portfolio sections" class="tabs">
+<button aria-selected="true" class="tab" data-page="about">
+       About
+      </button>
+<button aria-selected="false" class="tab" data-page="resume">
+       Résumé
+      </button>
+<button aria-selected="false" class="tab" data-page="portfolio">
+       Portfolio
+      </button>
+<button aria-selected="false" class="tab" data-page="contact">
+       Contact
+      </button>
+</nav>
+<button aria-label="Switch color theme" class="theme" id="theme">
+      ☀ Light
+     </button>
+</div>
+<div class="content">
+<section class="page active" id="about">
+<h2>
+       About Me
+      </h2>
+<div class="underline">
+</div>
+<p class="muted">
+    I am a <strong>Deaf design researcher</strong>, instructional designer, and
+    casual faculty member with over six years of experience in
+    UX research, accessibility evaluation, human–computer
+    interaction (HCI), and inclusive learning design.
 
-<script src="js/main.js" defer></script>
-  
+    A first-generation immigrant raised in Seattle, Washington,
+    I now call Nova Scotia, Canada, home. I use she/her pronouns.
+
+    I am currently a first-year <strong>PhD student in Information at
+    Dalhousie University</strong>, supervised by Dr. Coel Conrad.
+    My doctoral research is supported by the <strong>NSERC Canada
+    Graduate Research Scholarship – Doctoral</strong> (CGRS D).
+	</p>
+<p class="muted">
+    My work centers Deaf people and their lived experiences
+    in HCI research, integrating equity, accessibility, and
+    Deaf community-centered approaches into research,
+    design, and evaluation.
+
+    Drawing on an interdisciplinary background in instructional
+    design, UX/UI, and collaborative research, I explore
+    accessibility-focused artificial intelligence (AI),
+    wearable technologies, sign language technologies,
+    disability studies, and inclusive, culturally responsive
+    usability testing methods.
+
+    I welcome opportunities to connect, collaborate, and
+    exchange ideas with others who share an interest in
+    accessibility, inclusive technology, and human-centered design.
+	</p>
+<!-- WHAT I'M EXPLORING -->
+<h3>What I'm Exploring</h3>
+<div class="cards">
+<!-- Deaf-AI Interactions -->
+<div class="card">
+<video autoplay="" class="card-video" loop="" muted="" playsinline="">
+<source src="assets/videos/placeholder.mp4" type="video/mp4"/>
+            Your browser does not support HTML5 video.
+        </video>
+<h4>Deaf–AI Interactions</h4>
+<p>
+            Exploring how Deaf people interact with AI
+            technologies and how Deaf-centered approaches
+            can inform more accessible, equitable,
+            and inclusive AI experiences.
+        </p>
+</div>
+<!-- Wearable Technology -->
+<div class="card">
+<video autoplay="" class="card-video" loop="" muted="" playsinline="">
+<source src="assets/videos/placeholder.mp4" type="video/mp4"/>
+            Your browser does not support HTML5 video.
+        </video>
+<h4>Wearable Technology</h4>
+<p>
+            Investigating wearable technologies and their
+            potential to support accessibility,
+            communication, and everyday experiences
+            within Deaf communities.
+        </p>
+</div>
+<!-- User Research -->
+<div class="card">
+<video autoplay="" class="card-video" loop="" muted="" playsinline="">
+<source src="assets/videos/placeholder.mp4" type="video/mp4"/>
+            Your browser does not support HTML5 video.
+        </video>
+<h4>User Research</h4>
+<p>
+            Applying participatory and community-centered
+            research methods to understand user experiences,
+            evaluate accessibility, and inform
+            inclusive design decisions.
+        </p>
+</div>
+<!-- Collaboration -->
+<div class="card">
+<video autoplay="" class="card-video" loop="" muted="" playsinline="">
+<source src="assets/videos/placeholder.mp4" type="video/mp4"/>
+            Your browser does not support HTML5 video.
+        </video>
+<h4>Collaboration</h4>
+<p>
+            Collaborating across disciplines and with
+            Deaf communities to co-create meaningful,
+            accessible, and culturally responsive
+            research and technology.
+        </p>
+</div>
+</div>
+</section>
+<!-- RÉSUMÉ SECTION -->
+<section class="page" id="resume">
+<h2>Résumé</h2>
+<div class="underline"></div>
+<p class="muted">
+        Explore my academic background, research experience,
+        professional work, and technical skills.
+        You can view or download my résumé below.
+    	</p>
+<!-- Download Résumé Button -->
+<div class="resume-actions">
+<a class="resume-button" download="" href="assets/Nina Bernard-Tran - CV.pdf">
+            ↓ Download My Résumé
+        </a>
+<a class="resume-button secondary" href="assets/Nina Bernard-Tran - CV.pdf" rel="noopener noreferrer" target="_blank">
+            ↗ Open PDF
+        </a>
+</div>
+<!-- Embedded PDF Viewer -->
+<div class="resume-viewer">
+<iframe height="650" src="assets/Nina Bernard-Tran - CV.pdf" title="Nina Bernard-Tran Résumé" width="100%">
+</iframe>
+</div>
+</section>
+<!-- Portfolio -->
+<section class="page" id="portfolio">
+<h2>Portfolio</h2>
+<div class="underline"></div>
+<p class="muted">
+        Explore my research, design, and technical projects
+        focused on Deaf-centered technologies, accessibility,
+        human–computer interaction, and inclusive design.
+    </p>
+<div class="cards portfolio-grid">
+<!-- PROJECT 1: CHATGPT STUDY -->
+<article class="card project">
+<video aria-label="Video about the ChatGPT Study" class="project-video" controls="" playsinline="" preload="metadata">
+<source src="assets/videos/placeholder.mp4" type="video/mp4"/>
+                Your browser does not support HTML5 video.
+            </video>
+<div class="info">
+<span class="project-year">Current</span>
+<h4>ChatGPT Study</h4>
+<p>
+                    A multilingual online survey and interviews
+                    with Deaf participants across Europe exploring
+                    their interactions with ChatGPT.
+
+                    Findings highlight how Deaf people use ChatGPT
+                    as both a digital and language assistant,
+                    reducing reliance on human assistance while
+                    introducing new forms of dependency and
+                    hidden access labor.
+                </p>
+<div class="project-tags">
+<span>Generative AI</span>
+<span>Qualitative Research</span>
+<span>Multilingual</span>
+<span>Sociotechnical</span>
+</div>
+</div>
+</article>
+<!-- PROJECT 2: DEAFSAFEAI -->
+<article class="card project">
+<video aria-label="Video about the DeafSafeAI project" class="project-video" controls="" playsinline="" preload="metadata">
+<source src="assets/videos/placeholder.mp4" type="video/mp4"/>
+                Your browser does not support HTML5 video.
+            </video>
+<div class="info">
+<span class="project-year">2024</span>
+<h4>
+                    Advisory Group on AI and
+                    Sign Language Interpreting
+                    (#DeafSafeAI)
+                </h4>
+<p>
+                    Qualitative research centering Deaf expertise
+                    to integrate safety and equity into automatic
+                    AI interpreting (AIxAI) design.
+
+                    Moderated the first #DeafSafeAI symposium
+                    at Brown University in Providence,
+                    Rhode Island, featuring leading scholars
+                    and practitioners.
+                </p>
+<div class="project-tags">
+<span>AIxAI</span>
+<span>Sign Language</span>
+<span>Policy</span>
+<span>Symposium Moderator</span>
+</div>
+</div>
+</article>
+<!-- PROJECT 3: INTELLIGENT PERSONAL ASSISTANTS -->
+<article class="card project">
+<video aria-label="Video about intelligent personal assistants" class="project-video" controls="" playsinline="" preload="metadata">
+<source src="assets/videos/placeholder.mp4" type="video/mp4"/>
+                Your browser does not support HTML5 video.
+            </video>
+<div class="info">
+<span class="project-year">2023</span>
+<h4>
+                    Deaf Users Interacting with
+                    Intelligent Personal Assistants
+                </h4>
+<p>
+                    An 18-month Wizard-of-Oz experimental study
+                    examining how Deaf and hard-of-hearing
+                    (DHH) users interact with voice-based
+                    intelligent personal assistants (IPAs)
+                    in home environments.
+
+                    The study explores interaction preferences
+                    when sign language recognition
+                    is unavailable.
+                </p>
+<div class="project-tags">
+<span>Wizard-of-Oz</span>
+<span>R Programming</span>
+<span>ELAN</span>
+<span>Mixed Methods</span>
+</div>
+</div>
+</article>
+<!-- PROJECT 4: SIGNMATES -->
+<article class="card project">
+<video aria-label="Video demonstration of SignMates" class="project-video" controls="" playsinline="" preload="metadata">
+<source src="assets/videos/placeholder.mp4" type="video/mp4"/>
+                Your browser does not support HTML5 video.
+            </video>
+<div class="info">
+<span class="project-year">2023</span>
+<h4>SignMates Matchmaking App</h4>
+<p>
+                    Designed a Deaf-friendly matchmaking
+                    application in Figma for DHH users
+                    and hearing users interested in
+                    connecting with DHH partners.
+
+                    The prototype challenges hearing-centric
+                    dating app conventions and promotes
+                    equity, opportunity, and meaningful
+                    connections.
+                </p>
+<div class="project-tags">
+<span>Figma</span>
+<span>UX Design</span>
+<span>Inclusive Design</span>
+<span>Prototyping</span>
+</div>
+</div>
+</article>
+<!-- PROJECT 5: SIGN LANGUAGE RECOGNITION -->
+<article class="card project">
+<video aria-label="Video about Deaf perspectives on sign language recognition" class="project-video" controls="" playsinline="" preload="metadata">
+<source src="assets/videos/placeholder.mp4" type="video/mp4"/>
+                Your browser does not support HTML5 video.
+            </video>
+<div class="info">
+<span class="project-year">2022</span>
+<h4>
+                    Deaf Community Perspectives
+                    on Sign Language Recognition
+                </h4>
+<p>
+                    Survey research with Deaf participants
+                    in the United States exploring perspectives
+                    on automatic sign language translation
+                    (ASLT).
+
+                    The study investigates expectations,
+                    design preferences, and community concerns
+                    to inform user-centered ASLT development.
+                </p>
+<div class="project-tags">
+<span>Survey Research</span>
+<span>ASLT</span>
+<span>User-Centered Design</span>
+<span>Community Research</span>
+</div>
+</div>
+</article>
+<!-- PROJECT 6: CLIMATE DASHBOARD -->
+<article class="card project">
+<video aria-label="Video demonstration of the climate change dashboard" class="project-video" controls="" playsinline="" preload="metadata">
+<source src="assets/videos/placeholder.mp4" type="video/mp4"/>
+                Your browser does not support HTML5 video.
+            </video>
+<div class="info">
+<span class="project-year">2021</span>
+<h4>Climate Change Data Dashboard</h4>
+<p>
+                    Developed an interactive R Shiny dashboard
+                    visualizing global CO₂ emissions trends
+                    by country over time.
+
+                    Using data from Our World in Data,
+                    the application makes climate information
+                    more accessible and explorable
+                    for broader audiences.
+                </p>
+<div class="project-tags">
+<span>R Programming</span>
+<span>Shiny</span>
+<span>Data Visualization</span>
+<span>Climate Data</span>
+</div>
+</div>
+</article>
+</div>
+</section>
+<!-- CONTACT -->
+<section class="page" id="contact">
+<h2>Contact</h2>
+<div class="underline"></div>
+<h3>Let's Connect!</h3>
+<div class="contactbox">
+<p>
+            I'm always interested in connecting with
+            researchers, designers, and industry professionals
+            who are passionate about accessibility,
+            emerging technologies, and inclusive design.
+        </p>
+<p>
+            I'm currently seeking
+            <strong>research internship opportunities</strong>
+            in wearable AI, accessibility,
+            human–computer interaction (HCI),
+            and artificial intelligence/machine learning
+            (AI/ML).
+        </p>
+<p>
+            I also welcome opportunities for
+            interdisciplinary research collaborations,
+            knowledge exchange, and community-centered
+            technology development.
+        </p>
+<h3>Get in Touch</h3>
+<div class="contact-links">
+<!-- Email -->
+<a class="contact-link" href="mailto:nina.tran@dal.ca">
+                ✉ Email Me
+            </a>
+<!-- LinkedIn -->
+<a class="contact-link" href="https://www.linkedin.com/in/ninabernardtran/" rel="noopener noreferrer" target="_blank">
+                ↗ LinkedIn
+            </a>
+<!-- GitHub -->
+<a class="contact-link" href="https://github.com/ninabernardtran" rel="noopener noreferrer" target="_blank">
+                ↗ GitHub
+            </a>
+</div>
+</div>
+</section>
+</div>
+</main>
+</div>
+<script src="js/main.js"></script>
 </body>
 </html>
