@@ -1,7 +1,5 @@
 # Nina Bernard-Tran's Portfolio
 
-Deaf design researcher working at the intersection of **accessibility, instructional design, and AI**.
-
 ## Research Focus
 My work centers Deaf people and their lived experiences
 in the research, design, and evaluation of emerging
