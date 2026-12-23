@@ -38,7 +38,9 @@ I'm also interested in research internships involving
 **wearable AI, accessibility, HCI, and AI/ML**
 
 📧 Email: ninabernardtran@gmail.com  
+
 LinkedIn: https://www.linkedin.com/in/ninabernardtran/ 
+
 GitHub: https://github.com/ninabernardtran
 
 Content © 2026 Nina Bernard-Tran. Code may be reused with attribution.
