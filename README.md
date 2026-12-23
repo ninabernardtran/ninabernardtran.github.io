@@ -1,5 +1,3 @@
-# Nina Bernard-Tran's Portfolio
-
 ## Research Focus
 My work centers Deaf people and their lived experiences
 in the research, design, and evaluation of emerging
