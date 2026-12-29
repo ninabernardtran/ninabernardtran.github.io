@@ -622,3 +622,18 @@ h3 {
         transform: none;
     }
 }
+
+@media (max-width: 600px) {
+
+    .tabs {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .tab {
+        padding: 12px;
+        font-size: 0.8rem;
+    }
+
+}
